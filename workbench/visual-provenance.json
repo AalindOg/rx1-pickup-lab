@@ -1,0 +1,104 @@
+{
+  "0-base_link.obj": {
+    "input_faces": 228162,
+    "output_faces": 17999,
+    "max_extent_change_m": 0.0006636721931875394,
+    "visual_file": "0-base_link.stl"
+  },
+  "1-torso_yaw_link.obj": {
+    "input_faces": 473178,
+    "output_faces": 17999,
+    "max_extent_change_m": 0.0031433620805677576,
+    "visual_file": "1-torso_yaw_link.stl"
+  },
+  "torso_link.stl": {
+    "input_faces": 43732,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.0005220409838008894,
+    "visual_file": "torso_link.stl"
+  },
+  "head_base_link.stl": {
+    "input_faces": 33076,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.0022963268427083072,
+    "visual_file": "head_base_link.stl"
+  },
+  "neck_yaw_link.stl": {
+    "input_faces": 37158,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.0012485584162482827,
+    "visual_file": "neck_yaw_link.stl"
+  },
+  "neck_pitch_link.stl": {
+    "input_faces": 39312,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.0006723543134880654,
+    "visual_file": "neck_pitch_link.stl"
+  },
+  "6-head_depth_cam_mount_link.obj": {
+    "input_faces": 558437,
+    "output_faces": 64999,
+    "max_extent_change_m": 0.0038373973067182196,
+    "visual_file": "6-head_depth_cam_mount_link.stl"
+  },
+  "right_ear_link.stl": {
+    "input_faces": 3042,
+    "output_faces": 3042,
+    "max_extent_change_m": 0.0,
+    "visual_file": "right_ear_link.stl"
+  },
+  "left_ear_link.stl": {
+    "input_faces": 3042,
+    "output_faces": 3042,
+    "max_extent_change_m": 0.0,
+    "visual_file": "left_ear_link.stl"
+  },
+  "right_upper_arm_link.stl": {
+    "input_faces": 40040,
+    "output_faces": 18000,
+    "max_extent_change_m": 0.0002647250901735773,
+    "visual_file": "right_upper_arm_link.stl"
+  },
+  "right_elbow_link.stl": {
+    "input_faces": 67862,
+    "output_faces": 17999,
+    "max_extent_change_m": 0.002256664574831639,
+    "visual_file": "right_elbow_link.stl"
+  },
+  "right_forearm_link.stl": {
+    "input_faces": 27740,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.0015366222214562783,
+    "visual_file": "right_forearm_link.stl"
+  },
+  "right_hand_link.stl": {
+    "input_faces": 34872,
+    "output_faces": 3998,
+    "max_extent_change_m": 0.0030837160905337613,
+    "visual_file": "right_hand_link.stl"
+  },
+  "left_upper_arm_link.stl": {
+    "input_faces": 40040,
+    "output_faces": 18000,
+    "max_extent_change_m": 0.00026472509017358425,
+    "visual_file": "left_upper_arm_link.stl"
+  },
+  "left_elbow_link.stl": {
+    "input_faces": 67862,
+    "output_faces": 18000,
+    "max_extent_change_m": 0.0022566663293469014,
+    "visual_file": "left_elbow_link.stl"
+  },
+  "left_forearm_link.stl": {
+    "input_faces": 27740,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.0015366333635191201,
+    "visual_file": "left_forearm_link.stl"
+  },
+  "left_hand_link.stl": {
+    "input_faces": 34872,
+    "output_faces": 4000,
+    "max_extent_change_m": 0.003083712879478853,
+    "visual_file": "left_hand_link.stl"
+  }
+}

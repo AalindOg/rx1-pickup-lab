@@ -1,0 +1,9 @@
+node_modules/
+dist/
+evidence/
+.venv/
+.env*
+__pycache__/
+*.zip
+*.log
+run.jsonl

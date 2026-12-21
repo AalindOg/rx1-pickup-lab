@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/Red-Rabbit-Robotics/rx1",
+  "commit": "f74b7a96d18c52fbf12b6efc70b3652e66a740ff",
+  "meshes_sha256": {
+    "0-base_link.obj": "14d44a3922912a6951035da51cf075009ce97f91d4a09b0ec3c80755bd680689",
+    "1-torso_yaw_link.obj": "5e8f8ef6f7bf23ce796f3ea2e22930aa96498d85ec2a0ca268b921c6e2368d0e",
+    "torso_link.stl": "ab942cf3ee270d8986dce4f76d7f053cf34e940c9b5d19370b41c62ae19c9bf2",
+    "head_base_link.stl": "cfa23863113e5eedfb9d770b10d2937889aa60dc79737f69e863fe9a989eda2d",
+    "neck_yaw_link.stl": "4544d71d771da71deecb060abf1bd7650984fcfcaa0418b46912ee2cc1f4aafd",
+    "neck_pitch_link.stl": "83eb235eb46fc0f92b44896a025e350bd52a1e17444053d233eafa97b88bf5e2",
+    "6-head_depth_cam_mount_link.obj": "9b6fe58a9a8a6ffdb0ff83dbb6cdffd8f16810fabe7bceba936d442e9faf8728",
+    "right_ear_link.stl": "919698302f7a903bdfde8efea778ff38509b36e66562234649d9c2ea6d33d549",
+    "left_ear_link.stl": "8ee606c6ea26e37169d0b433f3055dc88974592faa4154740fac26d9d51009c3",
+    "right_upper_arm_link.stl": "b7ac980ce458077992367cb82cc9715f2b78585b8faa7ba047d2b4a4a937c385",
+    "right_elbow_link.stl": "654009d10604affffefa1c02d549fa7060273635fa68df7213943ee646aa4fac",
+    "right_forearm_link.stl": "1ec972ee3e15324a8615f79bc65079ec65cb497296970b971725e3cb7320510c",
+    "right_hand_link.stl": "de15743dd6c696357cf7181425169776532ec9944aa5ae1c640d818ba70a7b68",
+    "left_upper_arm_link.stl": "06590daa005a746c59b43ff3164f7e31b4fa2f052874f49b9ed5dd1f80e70863",
+    "left_elbow_link.stl": "e86738a2ada3d9ffaf995d0e0d7069f1e66a97f98c4b6f4241c1e0a6ad61a8e0",
+    "left_forearm_link.stl": "13a2d0239553583ecd952d61420f2739ee54ec333b8b66e3f7ac20611e00987a",
+    "left_hand_link.stl": "76bacfd55fc5f7ba6102b2850ec701c5ac3671f654e28f1cee4ddb9f856d5eae"
+  }
+}

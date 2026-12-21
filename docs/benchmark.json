@@ -1,0 +1,270 @@
+{
+  "cpu": "Xeon E5-2696 v2",
+  "affinity": [
+    12,
+    13
+  ],
+  "renderer_threads": 2,
+  "python": "3.13.12",
+  "mujoco": "3.3.7",
+  "baseline": [
+    {
+      "case": "121.71566761482687-1",
+      "wall_s": 12.22,
+      "rss_kib": 602220,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        960,
+        640
+      ],
+      "frames": 23,
+      "jpeg_bytes": 1324722,
+      "seed": 961320,
+      "steps": 3161,
+      "sim_s": 12.644,
+      "outcome": "pickup",
+      "target_hold_s": 1.436,
+      "target_end_hold_s": 1.436,
+      "target_peak_m": 0.15359,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "121.71566761482687-2",
+      "wall_s": 14.43,
+      "rss_kib": 602220,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        960,
+        640
+      ],
+      "frames": 23,
+      "jpeg_bytes": 1324722,
+      "seed": 961320,
+      "steps": 3161,
+      "sim_s": 12.644,
+      "outcome": "pickup",
+      "target_hold_s": 1.436,
+      "target_end_hold_s": 1.436,
+      "target_peak_m": 0.15359,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "121.71566761482687-3",
+      "wall_s": 14.48,
+      "rss_kib": 602764,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        960,
+        640
+      ],
+      "frames": 23,
+      "jpeg_bytes": 1324722,
+      "seed": 961320,
+      "steps": 3161,
+      "sim_s": 12.644,
+      "outcome": "pickup",
+      "target_hold_s": 1.436,
+      "target_end_hold_s": 1.436,
+      "target_peak_m": 0.15359,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "90-1",
+      "wall_s": 12.64,
+      "rss_kib": 604468,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        960,
+        640
+      ],
+      "frames": 23,
+      "jpeg_bytes": 1319339,
+      "seed": 961320,
+      "steps": 3137,
+      "sim_s": 12.548,
+      "outcome": "no_lift",
+      "target_hold_s": 0.0,
+      "target_end_hold_s": 0.0,
+      "target_peak_m": 0.06491,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "90-2",
+      "wall_s": 11.43,
+      "rss_kib": 602376,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        960,
+        640
+      ],
+      "frames": 23,
+      "jpeg_bytes": 1319339,
+      "seed": 961320,
+      "steps": 3137,
+      "sim_s": 12.548,
+      "outcome": "no_lift",
+      "target_hold_s": 0.0,
+      "target_end_hold_s": 0.0,
+      "target_peak_m": 0.06491,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "90-3",
+      "wall_s": 11.48,
+      "rss_kib": 602272,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        960,
+        640
+      ],
+      "frames": 23,
+      "jpeg_bytes": 1319339,
+      "seed": 961320,
+      "steps": 3137,
+      "sim_s": 12.548,
+      "outcome": "no_lift",
+      "target_hold_s": 0.0,
+      "target_end_hold_s": 0.0,
+      "target_peak_m": 0.06491,
+      "verified_pinch": false,
+      "warnings": 0
+    }
+  ],
+  "optimized": [
+    {
+      "case": "121.71566761482687-1",
+      "wall_s": 7.84,
+      "rss_kib": 552224,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        640,
+        424
+      ],
+      "frames": 23,
+      "jpeg_bytes": 678261,
+      "seed": 961320,
+      "steps": 3161,
+      "sim_s": 12.644,
+      "outcome": "pickup",
+      "target_hold_s": 1.436,
+      "target_end_hold_s": 1.436,
+      "target_peak_m": 0.15359,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "121.71566761482687-2",
+      "wall_s": 6.86,
+      "rss_kib": 552604,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        640,
+        424
+      ],
+      "frames": 23,
+      "jpeg_bytes": 678261,
+      "seed": 961320,
+      "steps": 3161,
+      "sim_s": 12.644,
+      "outcome": "pickup",
+      "target_hold_s": 1.436,
+      "target_end_hold_s": 1.436,
+      "target_peak_m": 0.15359,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "121.71566761482687-3",
+      "wall_s": 6.79,
+      "rss_kib": 552220,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        640,
+        424
+      ],
+      "frames": 23,
+      "jpeg_bytes": 678261,
+      "seed": 961320,
+      "steps": 3161,
+      "sim_s": 12.644,
+      "outcome": "pickup",
+      "target_hold_s": 1.436,
+      "target_end_hold_s": 1.436,
+      "target_peak_m": 0.15359,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "90-1",
+      "wall_s": 7.6,
+      "rss_kib": 552516,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        640,
+        424
+      ],
+      "frames": 23,
+      "jpeg_bytes": 679494,
+      "seed": 961320,
+      "steps": 3137,
+      "sim_s": 12.548,
+      "outcome": "no_lift",
+      "target_hold_s": 0.0,
+      "target_end_hold_s": 0.0,
+      "target_peak_m": 0.06491,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "90-2",
+      "wall_s": 7.52,
+      "rss_kib": 552608,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        640,
+        424
+      ],
+      "frames": 23,
+      "jpeg_bytes": 679494,
+      "seed": 961320,
+      "steps": 3137,
+      "sim_s": 12.548,
+      "outcome": "no_lift",
+      "target_hold_s": 0.0,
+      "target_end_hold_s": 0.0,
+      "target_peak_m": 0.06491,
+      "verified_pinch": false,
+      "warnings": 0
+    },
+    {
+      "case": "90-3",
+      "wall_s": 7.13,
+      "rss_kib": 552604,
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "resolution": [
+        640,
+        424
+      ],
+      "frames": 23,
+      "jpeg_bytes": 679494,
+      "seed": 961320,
+      "steps": 3137,
+      "sim_s": 12.548,
+      "outcome": "no_lift",
+      "target_hold_s": 0.0,
+      "target_end_hold_s": 0.0,
+      "target_peak_m": 0.06491,
+      "verified_pinch": false,
+      "warnings": 0
+    }
+  ],
+  "median_before_s": 12.43,
+  "median_after_s": 7.324999999999999,
+  "median_wall_reduction": 0.41069991954947715,
+  "median_payload_reduction": 0.48648877616666186
+}
